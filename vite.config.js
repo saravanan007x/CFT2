@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  base: "/CFT2/",
   resolve: {
     alias: {
       "@": fileURLToPath(new URL("./src", import.meta.url)),
