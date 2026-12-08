@@ -1,0 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FFFFFF;
+  --color-red: #1A1A1A;
+  --color-deep: #6B6B6B;
+  --color-yellow: #C9A24B;
+  --color-butter: #FFF5F7;
+  --color-cream: #FFFFFF;
+  --color-pink: #E6D9F2;
+  --color-ink: #1A1A1A;
+  --bg: #FFFFFF;
+  --bg-soft: #FFF5F7;
+  --primary: #F4A6B8;
+  --primary-dark: #E57F9A;
+  --lavender: #E6D9F2;
+  --gold: #C9A24B;
+  --text: #1A1A1A;
+  --muted: #6B6B6B;
+  --font-sans: "Montserrat", "DM Sans", sans-serif;
+  --font-display: "Great Vibes", cursive;
+  --font-hand: "Great Vibes", cursive;
+  --font-pixel: "Montserrat", sans-serif;
+  --font-tape: "Montserrat", sans-serif;
+}
+
+@theme {
+  --color-gold: #C9A24B;
+  --color-lavender: #E6D9F2;
+  --color-muted: #6B6B6B;
+}
+
+@layer base {
+  body { background: #fff; color: #1a1a1a; }
+}
+
+@keyframes scroll { to { transform: translateX(-50%); } }
+@keyframes twinkle { 50% { transform: rotate(15deg) scale(.85); } }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }

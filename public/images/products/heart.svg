@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="72%">
+      <stop offset="0" stop-color="#fff8e1"/>
+      <stop offset="1" stop-color="#f8c8d4"/>
+    </radialGradient>
+    <linearGradient id="heart" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff6b73"/>
+      <stop offset=".55" stop-color="#e3161c"/>
+      <stop offset="1" stop-color="#a80d16"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd66b"/>
+      <stop offset="1" stop-color="#d99b00"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#1a0a0a" flood-opacity=".18"/>
+    </filter>
+    <g id="spark">
+      <path d="M0 -22 L6 -6 L22 0 L6 6 L0 22 L-6 6 L-22 0 L-6 -6 Z" fill="#fff8e1"/>
+    </g>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="648" cy="150" r="120" fill="#fff1b8" opacity=".75"/>
+  <circle cx="130" cy="656" r="150" fill="#ffffff" opacity=".35"/>
+  <use href="#spark" x="646" y="252" opacity=".95"/>
+  <use href="#spark" x="170" y="270" opacity=".75" transform="scale(.72) translate(66 104)"/>
+  <use href="#spark" x="620" y="600" opacity=".55" transform="scale(.55) translate(508 490)"/>
+  <ellipse cx="400" cy="668" rx="190" ry="34" fill="#1a0a0a" opacity=".10"/>
+  <g filter="url(#shadow)">
+    <g stroke="#1a0a0a" stroke-width="7">
+      <circle cx="400" cy="148" r="24" fill="url(#gold)"/>
+      <circle cx="400" cy="190" r="22" fill="url(#gold)"/>
+      <circle cx="400" cy="230" r="20" fill="url(#gold)"/>
+    </g>
+    <path d="M400 626C276 528 196 448 196 344c0-76 58-126 126-126 38 0 64 18 78 44 14-26 40-44 78-44 68 0 126 50 126 126 0 104-80 184-204 282Z"
+      fill="url(#heart)" stroke="#1a0a0a" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M300 270c-30 10-48 38-48 74 0 20 6 42 18 64" fill="none" stroke="#ffffff" stroke-opacity=".7" stroke-width="16" stroke-linecap="round"/>
+    <ellipse cx="332" cy="300" rx="20" ry="34" fill="#ffffff" opacity=".45" transform="rotate(-28 332 300)"/>
+  </g>
+</svg>

@@ -1,0 +1,644 @@
+[
+  {
+    "id": "kinder-bouquet",
+    "name": "Kinder Joy Chocolate Bouquet",
+    "note": "A sweet surprise, wrapped with love",
+    "price": 1499,
+    "mrp": 1699,
+    "category": "Chocolate Bouquets",
+    "kind": "gift",
+    "badge": "handmade",
+    "image": "/images/craftestic/164812.png",
+    "rating": 5,
+    "reviews": 0,
+    "stock": 12,
+    "sku": "CC-CB-001",
+    "description": "A joyful hand-wrapped bouquet featuring Kinder favourites, delicate blooms and a soft ribbon finish. Custom colours and treats are welcome.",
+    "highlights": [
+      "Hand assembled to order",
+      "Choose ribbon and a note",
+      "A few days lead time for custom orders"
+    ],
+    "details": [
+      {
+        "label": "made with",
+        "value": "Kinder treats and decorative flowers"
+      },
+      {
+        "label": "care",
+        "value": "Keep cool and dry"
+      }
+    ],
+    "shipping": "Made to order; please allow 3â€“5 days",
+    "customizationOptions": [
+      {
+        "id": "ribbon",
+        "label": "Ribbon colour",
+        "type": "single-select",
+        "required": true,
+        "choices": [
+          {
+            "name": "Blush pink",
+            "priceDelta": 0
+          },
+          {
+            "name": "Royal blue",
+            "priceDelta": 50
+          },
+          {
+            "name": "Lavender",
+            "priceDelta": 0
+          }
+        ]
+      },
+      {
+        "id": "message",
+        "label": "Message card",
+        "type": "text",
+        "required": false,
+        "choices": []
+      }
+    ],
+    "isBestSeller": true,
+    "isNew": false
+  },
+  {
+    "id": "kitkat-bouquet",
+    "name": "KitKat Chocolate Bouquet",
+    "note": "A little chocolate, a lot of affection",
+    "price": 1299,
+    "mrp": 1499,
+    "category": "Chocolate Bouquets",
+    "kind": "gift",
+    "badge": "popular",
+    "image": "/images/craftestic/165001.png",
+    "rating": 5,
+    "reviews": 0,
+    "stock": 10,
+    "sku": "CC-CB-002",
+    "description": "A cheerful bouquet filled with chocolate favourites and finished by hand.",
+    "highlights": [
+      "Handmade arrangement",
+      "Personal message card available"
+    ],
+    "details": [],
+    "shipping": "Made to order; please allow 3â€“5 days",
+    "customizationOptions": [
+      {
+        "id": "ribbon",
+        "label": "Ribbon colour",
+        "type": "single-select",
+        "required": true,
+        "choices": [
+          {
+            "name": "Blush pink",
+            "priceDelta": 0
+          },
+          {
+            "name": "Royal blue",
+            "priceDelta": 50
+          },
+          {
+            "name": "Lavender",
+            "priceDelta": 0
+          }
+        ]
+      },
+      {
+        "id": "message",
+        "label": "Message card",
+        "type": "text",
+        "required": false,
+        "choices": []
+      }
+    ],
+    "isBestSeller": true,
+    "isNew": false
+  },
+  {
+    "id": "new-year-box",
+    "name": "New Year Surprise Gift Box",
+    "note": "A new year, wrapped in little joys",
+    "price": 1899,
+    "mrp": 2099,
+    "category": "Gift Boxes and Hampers",
+    "kind": "gift",
+    "badge": "made to order",
+    "image": "/images/craftestic/164843.png",
+    "rating": 5,
+    "reviews": 0,
+    "stock": 8,
+    "sku": "CC-GB-001",
+    "description": "A festive keepsake box with thoughtful treats, a handwritten card and handcrafted details.",
+    "highlights": [
+      "Choose a box style",
+      "Add a personal message"
+    ],
+    "details": [],
+    "shipping": "Made to order; please allow 3â€“5 days",
+    "customizationOptions": [
+      {
+        "id": "box",
+        "label": "Box style",
+        "type": "single-select",
+        "required": true,
+        "choices": [
+          {
+            "name": "Window box",
+            "priceDelta": 0
+          },
+          {
+            "name": "Heart-shaped box",
+            "priceDelta": 250
+          },
+          {
+            "name": "Plain white box",
+            "priceDelta": 0
+          }
+        ]
+      },
+      {
+        "id": "extras",
+        "label": "Add a little extra",
+        "type": "multi-select",
+        "required": false,
+        "min": 0,
+        "max": 3,
+        "choices": [
+          {
+            "name": "Mini teddy",
+            "priceDelta": 250
+          },
+          {
+            "name": "Photo print",
+            "priceDelta": 100
+          },
+          {
+            "name": "Handwritten note",
+            "priceDelta": 50
+          }
+        ]
+      },
+      {
+        "id": "message",
+        "label": "Message on the card",
+        "type": "text",
+        "required": false,
+        "choices": []
+      }
+    ],
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": "holiday-hamper",
+    "name": "Festive Keepsake Hamper",
+    "note": "A thoughtful bundle for your favourite person",
+    "price": 2299,
+    "mrp": 2499,
+    "category": "Gift Boxes and Hampers",
+    "kind": "gift",
+    "badge": "handmade",
+    "image": "/images/craftestic/164829.png",
+    "rating": 5,
+    "reviews": 0,
+    "stock": 7,
+    "sku": "CC-GB-002",
+    "description": "A custom hamper, arranged with seasonal surprises and finished with a handmade touch.",
+    "highlights": [
+      "Personalised card",
+      "Hand wrapped with ribbon"
+    ],
+    "details": [],
+    "shipping": "Made to order; please allow 3â€“5 days",
+    "customizationOptions": [
+      {
+        "id": "wrapping",
+        "label": "Wrapping colour",
+        "type": "single-select",
+        "required": true,
+        "choices": [
+          {
+            "name": "Blush",
+            "priceDelta": 0
+          },
+          {
+            "name": "Lavender",
+            "priceDelta": 0
+          },
+          {
+            "name": "Gold",
+            "priceDelta": 100
+          }
+        ]
+      },
+      {
+        "id": "message",
+        "label": "Message on the card",
+        "type": "text",
+        "required": false,
+        "choices": []
+      }
+    ],
+    "isBestSeller": false,
+    "isNew": false
+  },
+  {
+    "id": "royal-blue-roses",
+    "name": "Satin Rose Bouquet â€“ Royal Blue",
+    "note": "Forever flowers, folded petal by petal",
+    "price": 999,
+    "mrp": 1199,
+    "category": "Flower Bouquets",
+    "kind": "gift",
+    "badge": "handmade",
+    "image": "/images/craftestic/164944.png",
+    "rating": 5,
+    "reviews": 0,
+    "stock": 10,
+    "sku": "CC-FB-001",
+    "description": "Royal blue satin roses, made by hand and gathered into a keepsake bouquet.",
+    "highlights": [
+      "Handcrafted satin petals",
+      "Ribbon colour can be personalised"
+    ],
+    "details": [],
+    "shipping": "Made to order; please allow 3â€“5 days",
+    "customizationOptions": [
+      {
+        "id": "ribbon",
+        "label": "Ribbon colour",
+        "type": "single-select",
+        "required": true,
+        "choices": [
+          {
+            "name": "White",
+            "priceDelta": 0
+          },
+          {
+            "name": "Gold",
+            "priceDelta": 75
+          },
+          {
+            "name": "Blush pink",
+            "priceDelta": 0
+          }
+        ]
+      },
+      {
+        "id": "message",
+        "label": "Gift note",
+        "type": "text",
+        "required": false,
+        "choices": []
+      }
+    ],
+    "isBestSeller": true,
+    "isNew": false
+  },
+  {
+    "id": "mixed-blooms",
+    "name": "Mixed Ribbon Flower Bouquet",
+    "note": "A soft bunch of colour that lasts",
+    "price": 1299,
+    "mrp": 1499,
+    "category": "Flower Bouquets",
+    "kind": "gift",
+    "badge": "made to order",
+    "image": "/images/craftestic/165024.png",
+    "rating": 5,
+    "reviews": 0,
+    "stock": 10,
+    "sku": "CC-FB-002",
+    "description": "A colourful, handmade mix of ribbon flowers wrapped for gifting.",
+    "highlights": [
+      "Choose your palette",
+      "Made with care by hand"
+    ],
+    "details": [],
+    "shipping": "Made to order; please allow 3â€“5 days",
+    "customizationOptions": [
+      {
+        "id": "palette",
+        "label": "Flower palette",
+        "type": "single-select",
+        "required": true,
+        "choices": [
+          {
+            "name": "Blush and cream",
+            "priceDelta": 0
+          },
+          {
+            "name": "Lavender and white",
+            "priceDelta": 0
+          },
+          {
+            "name": "Bright mixed colours",
+            "priceDelta": 100
+          }
+        ]
+      }
+    ],
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": "memory-frame",
+    "name": "Memory Collage Photo Frame",
+    "note": "Your favourite moments, together",
+    "price": 1599,
+    "mrp": 1799,
+    "category": "Photo Frames and Scrapbook Collages",
+    "kind": "journal",
+    "badge": "personalised",
+    "image": "/images/craftestic/164902.png",
+    "rating": 5,
+    "reviews": 0,
+    "stock": 8,
+    "sku": "CC-PF-001",
+    "description": "A personalised collage frame assembled with your photos, colours and little details.",
+    "highlights": [
+      "Upload up to 6 photos when ordering",
+      "Layout made just for you"
+    ],
+    "details": [],
+    "shipping": "Made to order; please allow 5â€“7 days",
+    "customizationOptions": [
+      {
+        "id": "photos",
+        "label": "Upload your photos",
+        "type": "image-upload",
+        "required": true,
+        "choices": []
+      },
+      {
+        "id": "message",
+        "label": "Text to include",
+        "type": "text",
+        "required": false,
+        "choices": []
+      }
+    ],
+    "isBestSeller": false,
+    "isNew": false
+  },
+  {
+    "id": "scrapbook",
+    "name": "Handmade Scrapbook of Us",
+    "note": "A little book of your favourite chapters",
+    "price": 1999,
+    "mrp": 2299,
+    "category": "Photo Frames and Scrapbook Collages",
+    "kind": "journal",
+    "badge": "personalised",
+    "image": "/images/craftestic/164902.png",
+    "rating": 5,
+    "reviews": 0,
+    "stock": 6,
+    "sku": "CC-PF-002",
+    "description": "A handmade scrapbook personalised with photographs, notes and keepsake details.",
+    "highlights": [
+      "Personalised pages",
+      "Photo upload supported"
+    ],
+    "details": [],
+    "shipping": "Made to order; please allow 5â€“7 days",
+    "customizationOptions": [
+      {
+        "id": "photos",
+        "label": "Upload photos",
+        "type": "image-upload",
+        "required": true,
+        "choices": []
+      },
+      {
+        "id": "name",
+        "label": "Name on the cover",
+        "type": "text",
+        "required": false,
+        "choices": []
+      }
+    ],
+    "isBestSeller": false,
+    "isNew": false
+  },
+  {
+    "id": "custom-case",
+    "name": "Custom Collage Phone Case",
+    "note": "Carry your memories everywhere",
+    "price": 899,
+    "mrp": 1099,
+    "category": "Custom Phone Cases",
+    "kind": "heart",
+    "badge": "personalised",
+    "image": "/images/craftestic/164902.png",
+    "rating": 5,
+    "reviews": 0,
+    "stock": 10,
+    "sku": "CC-PC-001",
+    "description": "A custom collage case made from your photos and finished with a protective clear cover.",
+    "highlights": [
+      "Upload your photos",
+      "Add your phone model"
+    ],
+    "details": [],
+    "shipping": "Made to order; please allow 5â€“7 days",
+    "customizationOptions": [
+      {
+        "id": "model",
+        "label": "Phone model",
+        "type": "text",
+        "required": true,
+        "choices": []
+      },
+      {
+        "id": "photos",
+        "label": "Upload photos",
+        "type": "image-upload",
+        "required": true,
+        "choices": []
+      }
+    ],
+    "isBestSeller": false,
+    "isNew": false
+  },
+  {
+    "id": "flower-keychain",
+    "name": "Pipe Cleaner Flower Keychain",
+    "note": "A tiny bloom to take along",
+    "price": 349,
+    "mrp": 449,
+    "category": "Pipe Cleaner Keychains and Flowers",
+    "kind": "heart",
+    "badge": "handmade",
+    "image": "/images/craftestic/165016.png",
+    "rating": 5,
+    "reviews": 0,
+    "stock": 20,
+    "sku": "CC-PK-001",
+    "description": "A cheerful flower keychain shaped by hand from soft pipe cleaners.",
+    "highlights": [
+      "Pick your flower colour",
+      "Lightweight handmade charm"
+    ],
+    "details": [],
+    "shipping": "Made to order; please allow 3â€“5 days",
+    "customizationOptions": [
+      {
+        "id": "colour",
+        "label": "Flower colour",
+        "type": "single-select",
+        "required": true,
+        "choices": [
+          {
+            "name": "Lilac",
+            "priceDelta": 0
+          },
+          {
+            "name": "Pink",
+            "priceDelta": 0
+          },
+          {
+            "name": "Rainbow",
+            "priceDelta": 50
+          }
+        ]
+      },
+      {
+        "id": "name",
+        "label": "Name tag",
+        "type": "text",
+        "required": false,
+        "choices": []
+      }
+    ],
+    "isBestSeller": false,
+    "isNew": false
+  },
+  {
+    "id": "flower-charm",
+    "name": "Pipe Cleaner Flower Charm Set",
+    "note": "Little handmade flowers for bags and desks",
+    "price": 599,
+    "mrp": 699,
+    "category": "Pipe Cleaner Keychains and Flowers",
+    "kind": "heart",
+    "badge": "handmade",
+    "image": "/images/craftestic/165024.png",
+    "rating": 5,
+    "reviews": 0,
+    "stock": 16,
+    "sku": "CC-PK-002",
+    "description": "A set of soft pipe cleaner flowers, each twisted and finished by hand.",
+    "highlights": [
+      "Choose your colours",
+      "Made to order"
+    ],
+    "details": [],
+    "shipping": "Made to order; please allow 3â€“5 days",
+    "customizationOptions": [
+      {
+        "id": "colour",
+        "label": "Flower colours",
+        "type": "text",
+        "required": true,
+        "choices": []
+      }
+    ],
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": "fingerprint-tree",
+    "name": "Fingerprint Tree Wedding Canvas",
+    "note": "A keepsake made by everyone you love",
+    "price": 2499,
+    "mrp": 2799,
+    "category": "Wedding and Event Keepsakes",
+    "kind": "journal",
+    "badge": "personalised",
+    "image": "/images/craftestic/165055.png",
+    "rating": 5,
+    "reviews": 0,
+    "stock": 5,
+    "sku": "CC-WE-001",
+    "description": "A fingerprint tree canvas keepsake for guests to make part of your celebration.",
+    "highlights": [
+      "Personalised names and date",
+      "Made for your event"
+    ],
+    "details": [],
+    "shipping": "Made to order; please allow 7â€“10 days",
+    "customizationOptions": [
+      {
+        "id": "names",
+        "label": "Names and event date",
+        "type": "text",
+        "required": true,
+        "choices": []
+      },
+      {
+        "id": "date",
+        "label": "Event date",
+        "type": "date",
+        "required": true,
+        "choices": []
+      }
+    ],
+    "isBestSeller": false,
+    "isNew": false
+  },
+  {
+    "id": "guestbook",
+    "name": "Personalised Wedding Guest Book",
+    "note": "Messages to revisit for years",
+    "price": 1799,
+    "mrp": 1999,
+    "category": "Wedding and Event Keepsakes",
+    "kind": "journal",
+    "badge": "personalised",
+    "image": "/images/craftestic/165040.png",
+    "rating": 5,
+    "reviews": 0,
+    "stock": 6,
+    "sku": "CC-WE-002",
+    "description": "A handmade guest book personalised for your celebration, ready for wishes and memories.",
+    "highlights": [
+      "Custom cover text",
+      "A keepsake for your home"
+    ],
+    "details": [],
+    "shipping": "Made to order; please allow 7â€“10 days",
+    "customizationOptions": [
+      {
+        "id": "names",
+        "label": "Names and date",
+        "type": "text",
+        "required": true,
+        "choices": []
+      },
+      {
+        "id": "cover",
+        "label": "Cover colour",
+        "type": "single-select",
+        "required": true,
+        "choices": [
+          {
+            "name": "Blush",
+            "priceDelta": 0
+          },
+          {
+            "name": "White and gold",
+            "priceDelta": 150
+          },
+          {
+            "name": "Lavender",
+            "priceDelta": 0
+          }
+        ]
+      }
+    ],
+    "isBestSeller": false,
+    "isNew": false
+  }
+]

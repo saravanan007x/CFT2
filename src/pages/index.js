@@ -1,0 +1,9 @@
+export { HomePage } from "./HomePage";
+export { ShopPage } from "./ShopPage";
+export { ProductDetailPage } from "./ProductDetailPage";
+export { CartPage } from "./CartPage";
+export { ContactPage } from "./ContactPage";
+export { AboutPage } from "./AboutPage";
+export { FAQPage } from "./FAQPage";
+export { NotFoundPage } from "./NotFoundPage";
+export { EventPage } from "./EventPage";
