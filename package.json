@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "format": "oxfmt",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "deploy": "node -e \"require('fs').copyFileSync('dist/index.html','dist/404.html')\" && gh-pages -d dist"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",
