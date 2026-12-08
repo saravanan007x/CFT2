@@ -32,6 +32,7 @@ import {
   AdminNotFoundPage,
 } from "@/features/admin/pages";
 import { button, wa } from "@/shared/utils/site";
+import { asset } from "@/shared/utils/asset";
 
 function StoreShell() {
   const [modal, setModal] = useState("");
@@ -113,7 +114,7 @@ function StoreShell() {
       )}
       {modal === "search" && (
         <Modal title="looking for a little happy?" onClose={() => setModal("")}>
-          <form action="/shop">
+          <form action={asset("/shop")}>
             <input
               autoFocus
               aria-label="Search products"
@@ -135,7 +136,7 @@ function StoreShell() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, "")}>
       <Routes>
         <Route path="/admin/login" element={<AdminLoginPage />} />
         <Route path="/admin" element={<AdminLayout />}>

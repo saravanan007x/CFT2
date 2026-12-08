@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Icon, Photo } from "../art/Art";
 import { button, wrap } from "@/shared/utils/site";
+import { asset } from "@/shared/utils/asset";
 
 export function Footer() {
   const [done, setDone] = useState(false);
@@ -9,7 +10,7 @@ export function Footer() {
     <footer className="border-t-[3px] border-[#C9A24B] bg-[#FFF5F7] pb-24 pt-12 md:pb-6">
       <div className={`${wrap} grid gap-4 md:grid-cols-2 lg:grid-cols-[1.3fr_.8fr_.8fr_1.4fr]`}>
         <div className="rounded-2xl bg-cream p-6">
-          <Link to="/" aria-label="Craftestic Creator home"><img src="/images/craftestic-logo.png" alt="Craftestic Creator — Creating Handmade Gifts With Love" className="h-24 w-24 rounded-full" /></Link>
+          <Link to="/" aria-label="Craftestic Creator home"><img src={asset("/images/craftestic-logo.png")} alt="Craftestic Creator — Creating Handmade Gifts With Love" className="h-24 w-24 rounded-full" /></Link>
           <p className="mt-3 text-sm leading-6">
             Creating Handmade Gifts With Love.
           </p>

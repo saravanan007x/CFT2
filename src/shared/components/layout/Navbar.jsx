@@ -3,6 +3,7 @@ import { Link, NavLink, useLocation } from "react-router-dom";
 import { useCart } from "@/features/cart/useCart";
 import { Icon } from "../art/Art";
 import { wrap } from "@/shared/utils/site";
+import { asset } from "@/shared/utils/asset";
 
 export function Navbar({ onSignIn, onSearch }) {
   const { count } = useCart();
@@ -21,7 +22,7 @@ export function Navbar({ onSignIn, onSearch }) {
           aria-label="Craftestic Creator home"
           className="flex items-center gap-3"
         >
-          <img src="/images/craftestic-logo.png" alt="Craftestic Creator — Creating Handmade Gifts With Love" className="h-[68px] w-[68px] rounded-full object-cover" />
+          <img src={asset("/images/craftestic-logo.png")} alt="Craftestic Creator — Creating Handmade Gifts With Love" className="h-[68px] w-[68px] rounded-full object-cover" />
           <span className="hidden font-hand text-2xl text-ink sm:block">Creating Handmade Gifts With Love</span>
         </Link>
         <nav aria-label="Main navigation" className="hidden items-center gap-9 md:flex">

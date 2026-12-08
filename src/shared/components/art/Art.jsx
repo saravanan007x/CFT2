@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
+import { asset } from "@/shared/utils/asset";
 
 export function Photo({ src, alt, className = "", eager = false }) {
   const [failed, setFailed] = useState(false);
   useEffect(() => setFailed(false), [src]);
   return failed ? <div aria-label={alt || "Image unavailable"} className={`${className} bg-[#FFF5F7]`} /> : (
     <img
-      src={src}
+      src={asset(src)}
       alt={alt}
       className={className}
       loading={eager ? "eager" : "lazy"}
