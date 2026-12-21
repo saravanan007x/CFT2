@@ -6,10 +6,11 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:github-pages": "node -e \"const { spawnSync } = require('node:child_process'); const result = spawnSync('vite', ['build'], { stdio: 'inherit', shell: true, env: { ...process.env, VITE_BASE_PATH: '/CFT2/' } }); process.exit(result.status ?? 1);\"",
     "preview": "vite preview",
     "format": "oxfmt",
-    "predeploy": "npm run build",
-    "deploy": "node -e \"require('fs').copyFileSync('dist/index.html','dist/404.html')\" && gh-pages -d dist"
+    "predeploy": "npm run build:github-pages",
+    "deploy": "npm run build:github-pages && node -e \"const fs=require('fs');fs.copyFileSync('dist/index.html','dist/404.html');fs.writeFileSync('dist/.gitattributes','* -filter -diff -merge -text\\n')\" && gh-pages -d dist --dotfiles --nojekyll"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",
